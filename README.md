@@ -1,19 +1,18 @@
-# excuse-late-work
+# Funniest Excuse for Being Late to Work
 
-[![make.fun · u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf)
+[![bounty](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf)
 [![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf/Namskuy/excuse-late-work/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf)
 [![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf/Namskuy/excuse-late-work/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf)
 
-A small program that writes one line: the funniest excuse for being late to
-work. The line was chosen by a 30-to-1 funnel judged against the brief —
-joke lands, fresh twist, easy to say out loud to a manager, ridiculous yet
-believable. See FUNNEL.md for the full selection record.
+One line: a six-year-old hid the badge in her lunchbox so her
+parent would have to visit her school. HR has been
+outmanoeuvred. `main.ts` writes it to `/output/entry.txt`
+(or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
 ## Run it
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/tmp/out node --experimental-strip-types main.ts
-cat /tmp/out/entry.txt
+node main.ts
 ```
 
 ---
